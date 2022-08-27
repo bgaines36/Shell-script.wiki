@@ -1,10 +1,10 @@
 **Articles**
 
-The create_file.sh had a error on the auto increment systax 
+create_file.sh 
 
 https://linuxize.com/post/bash-increment-decrement-variable/
 
-I could not test my script in the test1 or good morning script due to a extra space
+Test1.sh
  
 https://www.shells.com/l/en-US/tutorial/How-to-Fix-Shell-Script-Permission-Denied-Error-in-Linux
 
