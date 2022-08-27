@@ -1,6 +1,6 @@
 **Articles**
 
-create_file.sh 
+Create_file.sh 
 
 https://linuxize.com/post/bash-increment-decrement-variable/
 
